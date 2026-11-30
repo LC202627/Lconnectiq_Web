@@ -6,7 +6,7 @@ import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from "@
 const SERVICES = [
   "Construction Document Management",
   "Remote Project Coordination Support",
-  "Procore & Construction Technology",
+  "Construction Technology Support",
   "BIM, CAD & Drafting",
   "Project Controls & Reporting",
   "Workflow & Process Improvement",

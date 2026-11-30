@@ -53,7 +53,7 @@ async function main() {
             makesOffer: [
               "Construction Document Management",
               "Remote Project Coordination Support",
-              "Procore Management & Construction Technology Support",
+              "Construction Technology Support",
               "BIM, CAD & Drafting Support",
               "Project Controls, Reporting & Data Management",
               "Workflow & Process Improvement",

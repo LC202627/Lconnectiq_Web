@@ -62,7 +62,7 @@ export const PORTFOLIO_ITEMS = [
       Composition: "3-story block · roof wing · braced projection",
       Levels: "3",
     },
-    services: ["BIM, CAD & Drafting", "Remote Project Coordination Support", "Procore & Construction Technology"],
+    services: ["BIM, CAD & Drafting", "Remote Project Coordination Support", "Construction Technology Support"],
     highlights: [
       "Ribbed metal roof spanning two offset elevations on open steel framing",
       "Diagonal steel struts supporting an overhanging ground-floor slab",
@@ -131,7 +131,7 @@ export const PORTFOLIO_ITEMS = [
       Composition: "Shear wall · open floors · core · base",
       Levels: "High-rise",
     },
-    services: ["BIM, CAD & Drafting", "Remote Project Coordination Support", "Procore & Construction Technology"],
+    services: ["BIM, CAD & Drafting", "Remote Project Coordination Support", "Construction Technology Support"],
     highlights: [
       "Tall rectangular concrete shear wall with stacked open floors",
       "Cylindrical central core with curved floor plates and ladder-frame support",
