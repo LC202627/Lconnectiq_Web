@@ -24,8 +24,10 @@ export default function PositioningSection() {
         <Reveal delay={0.1} className="space-y-5">
           <p className="text-ink-soft text-[17px] leading-relaxed">
             LConnectiQ is a construction back-office and workflow support company serving the AEC
-            industry across the Southeast. We don&apos;t provide design services or manage
-            construction. We support project execution and information workflows, while
+            industry. We combine experienced human review, disciplined project coordination, and
+            structured workflows with supervised technology and automation to help project teams
+            stay organized, informed, and in control. We don&apos;t provide design services or
+            manage construction. We support project execution and information workflows, while
             decision-making authority stays with the professionals responsible for it.
           </p>
           <p className="text-ink-soft text-[17px] leading-relaxed">
