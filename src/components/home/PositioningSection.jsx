@@ -31,8 +31,8 @@ export default function PositioningSection() {
             decision-making authority stays with the professionals responsible for it.
           </p>
           <p className="text-ink-soft text-[17px] leading-relaxed">
-            Most teams already pay for powerful platforms (Procore, BIM tools, cloud drives) but
-            adoption stalls without dedicated support. We make the tools you already own produce:
+            Most teams already pay for powerful platforms (construction management software, BIM
+            tools, cloud drives) but adoption stalls without dedicated support. We make the tools you already own produce:
             faster RFI and submittal cycles, cleaner coordination, enforced version control, and
             closeout readiness from day one.
           </p>
