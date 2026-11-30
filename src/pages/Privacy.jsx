@@ -7,7 +7,7 @@ import Reveal from "@/components/shared/Reveal";
 export default function Privacy() {
   return (
     <div>
-      <PageHeader eyebrow="Legal" title="Privacy Policy" subtitle="Effective date: November 9, 2026" />
+      <PageHeader eyebrow="Legal" title="Privacy Policy" subtitle="Effective date: November 30, 2026" />
       <section className="py-16 md:py-20 bg-white">
         <Reveal className="max-w-[860px] mx-auto px-6">
           <LegalSection heading="1. Who we are">
@@ -32,8 +32,9 @@ export default function Privacy() {
                 may automatically collect basic technical data such as IP address, browser type, and
                 pages visited. Our contact form also uses Cloudflare Turnstile, a security check that
                 processes technical signals from your browser, such as your IP address and browser
-                details, to tell people apart from automated bots. If analytics tools are enabled,
-                they may collect usage data and an approximate location.
+                details, to tell people apart from automated bots. We also use Cloudflare Web
+                Analytics to understand how visitors use this website. It collects usage data such as
+                pages visited, referring page, browser and device type, and approximate location.
               </li>
             </ul>
           </LegalSection>
@@ -56,7 +57,7 @@ export default function Privacy() {
             <p>
               We share information only with service providers that help us operate (such as our
               email and productivity platform, our website hosting provider, our form-processing
-              service, and our spam-prevention service), and only so they can perform those functions. We may also disclose
+              service, our analytics service, and our spam-prevention service), and only so they can perform those functions. We may also disclose
               information if required by law, or as part of a business transaction such as a merger
               or sale, in which case this policy would continue to apply to your information.
             </p>
@@ -74,8 +75,8 @@ export default function Privacy() {
           <LegalSection heading="7. Cookies and analytics">
             <p>
               This site currently sets no marketing cookies. The spam check on our contact form may use
-              cookies or similar browser storage solely to verify that you are a person. If we enable
-              analytics, small cookies may be used to measure site usage. You can block or delete
+              cookies or similar browser storage solely to verify that you are a person. Our analytics
+              service may use cookies or similar technologies only to measure site usage. You can block or delete
               cookies in your browser settings at any time without losing access to this site, though
               blocking them may prevent the contact form&apos;s spam check from working.
             </p>
