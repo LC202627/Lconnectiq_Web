@@ -27,12 +27,12 @@ export const SERVICES = [
   },
   {
     idx: "03",
-    title: "Procore Management & Construction Technology Support",
+    title: "Construction Technology Support",
     tag: "Platform support",
     summary:
-      "Procore setup and configuration, plus day-to-day construction-technology support.",
+      "Setup and configuration, plus day-to-day support for the construction technology platforms your team uses.",
     points: [
-      "Procore setup, permissions, and templates",
+      "Platform setup, permissions, and templates",
       "Workflow configuration and platform governance",
       "Management and data organization",
       "Reporting and construction-technology support",
