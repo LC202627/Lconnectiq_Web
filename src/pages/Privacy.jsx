@@ -7,7 +7,7 @@ import Reveal from "@/components/shared/Reveal";
 export default function Privacy() {
   return (
     <div>
-      <PageHeader eyebrow="Legal" title="Privacy Policy" subtitle="Effective date: December 1, 2026" />
+      <PageHeader eyebrow="Legal" title="Privacy Policy" subtitle="Effective date: November 30, 2026" />
       <section className="py-16 md:py-20 bg-white">
         <Reveal className="max-w-[860px] mx-auto px-6">
           <LegalSection heading="1. Who we are">
@@ -92,8 +92,7 @@ export default function Privacy() {
           <LegalSection heading="9. Security">
             <p>
               We use reasonable administrative and technical safeguards to protect your
-              information, including two-step verification on our key accounts and access
-              controls on our systems. No method of transmission or
+              information, including access controls on our systems. No method of transmission or
               storage is 100% secure, so we cannot guarantee absolute security.
             </p>
           </LegalSection>
