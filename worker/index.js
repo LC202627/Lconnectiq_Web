@@ -38,7 +38,7 @@ const PRERENDERED_ROUTES = {
 // Every path the SPA actually renders. Anything else gets the SPA shell with a
 // real HTTP 404 (so search engines drop it) — the in-app "not found" screen
 // renders as usual. Keep in sync with <Routes> in src/App.jsx.
-const KNOWN_ROUTES = new Set([...Object.keys(PRERENDERED_ROUTES), "/interface-report"]);
+const KNOWN_ROUTES = new Set(Object.keys(PRERENDERED_ROUTES));
 const PORTFOLIO_SLUGS = new Set(PORTFOLIO_ITEMS.map((p) => p.slug));
 
 function isKnownRoute(pathname) {

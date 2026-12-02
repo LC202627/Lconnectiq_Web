@@ -12,6 +12,7 @@ export default function SiteFooter() {
       <div className="max-w-[1240px] mx-auto px-6 md:px-7">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-8 border-b border-white/10">
           <nav className="flex flex-wrap gap-x-7 gap-y-3 md:justify-end">
+            <Link to="/services" className="text-sm hover:text-gold-soft transition-colors">Services</Link>
             <Link to="/about" className="text-sm hover:text-gold-soft transition-colors">About</Link>
             <Link to="/portfolio" className="text-sm hover:text-gold-soft transition-colors">Portfolio</Link>
             <Link to="/contact" className="text-sm hover:text-gold-soft transition-colors">Contact</Link>
