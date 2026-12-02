@@ -63,7 +63,16 @@ async function main() {
               },
             ],
           })}</script>`
-        : "";
+        : route.startsWith("/services/")
+          ? `<script type="application/ld+json">${JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Service",
+              name: title.split(" | ")[0],
+              description,
+              url: canonical,
+              provider: { "@id": `${SITE_URL}/#organization` },
+            })}</script>`
+          : "";
 
     let page = shell
       .replace(/<title>.*<\/title>/, `<title>${escapeHtml(title)}</title>`)

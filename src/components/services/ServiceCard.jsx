@@ -1,4 +1,6 @@
 import React from "react";
+import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/shared/Reveal";
 
 export default function ServiceCard({ service, delay = 0, full = false }) {
@@ -18,6 +20,14 @@ export default function ServiceCard({ service, delay = 0, full = false }) {
             </li>
           ))}
         </ul>
+      )}
+      {service.to && (
+        <Link
+          to={service.to}
+          className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-gold-deep after:absolute after:inset-0"
+        >
+          Learn more <ArrowRight size={16} />
+        </Link>
       )}
     </Reveal>
   );
