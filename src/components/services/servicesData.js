@@ -1,19 +1,62 @@
-export const SERVICES = [
+// Core services are the flagship offers; supporting capabilities complement them.
+export const CORE_SERVICES = [
   {
     idx: "01",
-    title: "Construction Document Management",
+    title: "Managed Document Control",
     tag: "Process control",
     summary:
       "RFI and submittal administration, drawing and specification control, and a clear, organized document trail from project start through records turnover.",
     points: [
       "RFI and submittal administration, transmittals, registers, and correspondence",
       "Drawing and specification control with document tracking",
-      "Closeout, O&M, and warranty compilation",
-      "As-built coordination and records turnover",
+      "Controlled project records and correspondence trail",
+      "Document tracking from project start through records turnover",
     ],
   },
   {
     idx: "02",
+    title: "Managed Project Closeout",
+    tag: "Closeout and turnover",
+    summary:
+      "Organized closeout from punch through records turnover: O&M, warranty, and as-built documentation compiled and handed over complete.",
+    points: [
+      "Closeout, O&M, and warranty compilation",
+      "As-built coordination and records turnover",
+      "Punch and closeout support",
+      "Closeout tracking through final turnover",
+    ],
+  },
+  {
+    idx: "03",
+    title: "Structural Drafting Services",
+    tag: "Production support",
+    summary:
+      "Structural drafting and 3D modeling support, including drawing and model revisions, schedules, and data extraction.",
+    points: [
+      "Structural drafting and 3D modeling",
+      "Drawing and model revisions",
+      "Schedules and layouts",
+      "Material and data extraction and related production support",
+    ],
+  },
+];
+
+export const SUPPORTING_CAPABILITIES = [
+  {
+    idx: "04",
+    title: "BIM & CAD Support",
+    tag: "Production support",
+    summary:
+      "BIM production and model coordination, including support with identifying model clashes.",
+    points: [
+      "BIM production support",
+      "Drawing and model coordination",
+      "Support with identifying model clashes",
+      "Layouts and related production support",
+    ],
+  },
+  {
+    idx: "05",
     title: "Remote Project Coordination Support",
     tag: "Execution support",
     summary:
@@ -26,33 +69,7 @@ export const SERVICES = [
     ],
   },
   {
-    idx: "03",
-    title: "Construction Technology Support",
-    tag: "Platform support",
-    summary:
-      "Setup and configuration, plus day-to-day support for the construction technology platforms your team uses.",
-    points: [
-      "Platform setup, permissions, and templates",
-      "Workflow configuration and platform governance",
-      "Management and data organization",
-      "Reporting and construction-technology support",
-    ],
-  },
-  {
-    idx: "04",
-    title: "BIM, CAD & Drafting Support",
-    tag: "Production support",
-    summary:
-      "Structural drafting, BIM production, and drawing and model coordination, including drawing and model revisions, schedules, and data extraction.",
-    points: [
-      "Structural drafting, BIM production, and 3D modeling",
-      "Drawing and model coordination and revisions",
-      "Schedules, layouts, and support with identifying model clashes",
-      "Material and data extraction and related production support",
-    ],
-  },
-  {
-    idx: "05",
+    idx: "06",
     title: "Project Controls, Reporting & Data Management",
     tag: "Controls and reporting",
     summary:
@@ -65,7 +82,20 @@ export const SERVICES = [
     ],
   },
   {
-    idx: "06",
+    idx: "07",
+    title: "Construction Technology Support",
+    tag: "Platform support",
+    summary:
+      "Setup and configuration, plus day-to-day support for the construction technology platforms your team uses.",
+    points: [
+      "Platform setup, permissions, and templates",
+      "Workflow configuration and platform governance",
+      "Management and data organization",
+      "Reporting and construction-technology support",
+    ],
+  },
+  {
+    idx: "08",
     title: "Workflow & Process Improvement",
     tag: "Process efficiency",
     summary:
@@ -78,3 +108,5 @@ export const SERVICES = [
     ],
   },
 ];
+
+export const SERVICES = [...CORE_SERVICES, ...SUPPORTING_CAPABILITIES];

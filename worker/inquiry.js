@@ -122,5 +122,41 @@ export async function handleInquiry(request, env) {
     return json({ error: "Could not send the inquiry" }, 502);
   }
 
+  // Confirmation to the sender. Fixed text only (nothing the visitor typed is
+  // echoed except their first name), and a failure here never fails the
+  // inquiry, which has already been delivered above.
+  try {
+    const confirmText = [
+      `Hello ${first},`,
+      "",
+      "Thank you for contacting LConnectiQ. We have received your inquiry and will respond within one business day.",
+      "",
+      "If you did not submit this request, you can ignore this email.",
+      "",
+      "LConnectiQ",
+      "info@lconnectiq.com",
+    ].join("\n");
+    const confirmRes = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        authorization: `Bearer ${apiKey}`,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({
+        from,
+        to: email,
+        reply_to: to,
+        subject: "We received your inquiry | LConnectiQ",
+        text: confirmText,
+      }),
+    });
+    if (!confirmRes.ok) {
+      const detail = await confirmRes.text().catch(() => "");
+      console.error("inquiry: confirmation email failed", confirmRes.status, detail);
+    }
+  } catch (err) {
+    console.error("inquiry: confirmation email error", err);
+  }
+
   return json({ ok: true });
 }
