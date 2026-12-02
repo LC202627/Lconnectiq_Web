@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Eyebrow from "@/components/shared/Eyebrow";
@@ -73,8 +72,7 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 0.61, 0.36, 1] }}
           className="text-white font-bold leading-[1.05] tracking-tight text-[clamp(34px,6vw,64px)] max-w-[18ch]"
         >
-          The execution layer your{" "}
-          <span className="text-gold-soft">construction project</span> is missing.
+          The execution layer your <span className="text-gold-soft">project</span> is missing.
         </motion.h1>
 
         <motion.p
@@ -83,10 +81,7 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.45, ease: [0.22, 0.61, 0.36, 1] }}
           className="text-white text-[clamp(16px,2.1vw,21px)] max-w-[54ch] mt-6"
         >
-          LConnectiQ is a construction back-office and workflow support company serving the AEC
-          industry. We run construction document management, remote project coordination support,
-          construction technology support, BIM/CAD and drafting, project controls, and workflow
-          improvement, so your projects move faster, cleaner, and with less administrative risk.
+          Clean records during construction.
         </motion.p>
 
         <motion.div
@@ -99,14 +94,8 @@ export default function Hero() {
             href="#services-teaser"
             className="inline-flex items-center gap-2.5 font-semibold text-[15px] rounded-sm bg-[#9a8200] text-navy px-7 py-4 shadow-[0_8px_30px_-6px_rgba(154,130,0,0.55)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_10px_36px_-4px_rgba(255,255,255,0.5)]"
           >
-            Explore services <ArrowRight size={16} />
+            See how it works <ArrowRight size={16} />
           </a>
-          <Link
-            to="/contact"
-            className="inline-flex items-center gap-2.5 font-semibold text-[15px] rounded-sm border border-white/40 text-white px-7 py-4 transition-all duration-300 hover:border-white hover:bg-white/10"
-          >
-            Start a project
-          </Link>
         </motion.div>
       </div>
     </header>

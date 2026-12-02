@@ -59,7 +59,7 @@ export default function ProjectDetail() {
             />
           </div>
           <p className="text-[11px] font-semibold tracking-[0.1em] uppercase text-ink-soft mt-3">
-            {project.meta} · Isometric structural rendering
+            Illustrative sample · {project.meta} · Isometric structural rendering
           </p>
         </Reveal>
 

@@ -18,6 +18,9 @@ export default function PortfolioCard({ item, delay = 0 }) {
           <span className="absolute top-3.5 left-3.5 text-[11px] font-bold tracking-[0.1em] uppercase text-navy bg-[#9a8200] px-2.5 py-1.5 rounded-sm">
             {item.category}
           </span>
+          <span className="absolute bottom-3.5 left-3.5 text-[11px] font-semibold tracking-[0.1em] uppercase text-white bg-navy/80 px-2.5 py-1.5 rounded-sm">
+            Illustrative sample
+          </span>
           <span className="absolute bottom-3.5 right-3.5 w-9 h-9 rounded-full bg-navy text-white flex items-center justify-center opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
             <ArrowUpRight size={16} />
           </span>

@@ -10,14 +10,14 @@ export const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const ROUTE_META = {
   "/": {
-    title: "LConnectiQ | Construction Document & Back-Office Support",
+    title: "LConnectiQ | Construction Document Control & Closeout",
     description:
-      "Construction back-office and workflow support for the AEC industry: construction document management, remote project coordination, construction technology support, BIM and CAD support, project controls and reporting, and workflow improvement. Serving the Southeast.",
+      "Managed document control, managed project closeout, and structural drafting services for construction teams, supported by BIM and CAD, project coordination, project controls, construction technology, and workflow support. Serving the Southeast.",
   },
   "/services": {
-    title: "Construction Document Management Services | LConnectiQ",
+    title: "Document Control, Closeout & Drafting Services | LConnectiQ",
     description:
-      "Construction Document Management, Remote Project Coordination Support, Construction Technology Support, BIM/CAD & Drafting Support, Project Controls & Reporting, and Workflow & Process Improvement.",
+      "Managed Document Control, Managed Project Closeout, and Structural Drafting Services, supported by BIM & CAD, project coordination, project controls, construction technology, and workflow support.",
   },
   "/portfolio": {
     title: "Portfolio | LConnectiQ",
