@@ -1,4 +1,3 @@
-const BASE = "https://media.base44.com/images/public/6a9705851490e4fe54db65e8/";
 
 export const PORTFOLIO_ITEMS = [
   {
@@ -121,7 +120,7 @@ export const PORTFOLIO_ITEMS = [
     slug: "private-building",
     category: "Commercial",
     meta: "Structural BIM Model",
-    image: `${BASE}c7c3abf4a_Privatebuilding.png`,
+    image: "/portfolio/private-building.webp",
     location: "Tallahassee, FL",
     summary:
       "High-rise under construction with a tall concrete shear wall, stacked open-sided floors, a cylindrical central core with curved plates, and a monolithic multi-tier concrete foundation.",
@@ -144,7 +143,7 @@ export const PORTFOLIO_ITEMS = [
     slug: "steel-framed-building",
     category: "Steel",
     meta: "Structural BIM Model",
-    image: `${BASE}f871203e3_Steel-FramedBuilding.png`,
+    image: "/portfolio/steel-framed-building.webp",
     location: "Florida",
     summary:
       "Multi-level steel and concrete structural model with tiered platforms, a network of vertical columns, angular support struts at the lower front levels, and ribbed metallic deck surfaces.",

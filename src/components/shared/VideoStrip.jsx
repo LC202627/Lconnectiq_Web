@@ -3,7 +3,7 @@ import Eyebrow from "@/components/shared/Eyebrow";
 import Reveal from "@/components/shared/Reveal";
 
 const VIDEO_URL =
-  "https://media.base44.com/videos/public/user_69efa00d86253571e2232b14/6f829cd56_ElevenLabs_video_flux-3_createadrone_2026-08-22T08_25_29.mp4";
+  "/media/hero.mp4";
 
 export default function VideoStrip({ eyebrow, title, description }) {
   return (
