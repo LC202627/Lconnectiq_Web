@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import Eyebrow from "@/components/shared/Eyebrow";
 
 const HERO_VIDEO =
-  "https://media.base44.com/videos/public/user_69efa00d86253571e2232b14/6f829cd56_ElevenLabs_video_flux-3_createadrone_2026-08-22T08_25_29.mp4";
+  "/media/hero.mp4";
 
 const OVERLAY =
   "radial-gradient(120% 120% at 75% 8%, rgba(20,22,42,.32) 0%, rgba(20,22,42,.55) 48%, rgba(12,14,26,.82) 100%)";
