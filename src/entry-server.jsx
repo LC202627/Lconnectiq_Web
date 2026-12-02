@@ -11,6 +11,8 @@ import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import Privacy from "@/pages/Privacy";
 import Terms from "@/pages/Terms";
+import ServicePage from "@/pages/ServicePage";
+import { SERVICE_PAGES } from "@/components/services/servicesData";
 import SiteLayout from "@/components/layout/SiteLayout";
 import { ROUTE_META } from "@/lib/seo";
 
@@ -26,6 +28,9 @@ const COMPONENTS = {
   "/contact": Contact,
   "/privacy": Privacy,
   "/terms": Terms,
+  ...Object.fromEntries(
+    SERVICE_PAGES.map((page) => [page.path, () => <ServicePage page={page} />])
+  ),
 };
 
 export const ROUTES = Object.fromEntries(

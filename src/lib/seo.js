@@ -19,6 +19,21 @@ export const ROUTE_META = {
     description:
       "Managed Document Control, Managed Project Closeout, and Structural Drafting Services, supported by BIM & CAD, project coordination, project controls, construction technology, and workflow support.",
   },
+  "/services/document-control": {
+    title: "Managed Document Control | LConnectiQ",
+    description:
+      "RFI and submittal administration, drawing and specification control, registers, and a controlled document trail for construction projects.",
+  },
+  "/services/project-closeout": {
+    title: "Managed Project Closeout | LConnectiQ",
+    description:
+      "Closeout, O&M, and warranty compilation, as-built coordination, and records turnover for construction projects.",
+  },
+  "/services/structural-drafting": {
+    title: "Structural Drafting & BIM/CAD Services | LConnectiQ",
+    description:
+      "Structural drafting, 3D modeling, BIM production, and drawing and model coordination support for construction teams.",
+  },
   "/portfolio": {
     title: "Portfolio | LConnectiQ",
     description:

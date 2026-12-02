@@ -28,6 +28,9 @@ import { PORTFOLIO_ITEMS } from "../src/components/portfolio/portfolioData.js";
 const PRERENDERED_ROUTES = {
   "/": "home",
   "/services": "services",
+  "/services/document-control": "services-document-control",
+  "/services/project-closeout": "services-project-closeout",
+  "/services/structural-drafting": "services-structural-drafting",
   "/portfolio": "portfolio",
   "/about": "about",
   "/contact": "contact",

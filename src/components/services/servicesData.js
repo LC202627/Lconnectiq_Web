@@ -2,6 +2,7 @@
 export const CORE_SERVICES = [
   {
     idx: "01",
+    to: "/services/document-control",
     title: "Managed Document Control",
     tag: "Process control",
     summary:
@@ -15,6 +16,7 @@ export const CORE_SERVICES = [
   },
   {
     idx: "02",
+    to: "/services/project-closeout",
     title: "Managed Project Closeout",
     tag: "Closeout and turnover",
     summary:
@@ -28,6 +30,7 @@ export const CORE_SERVICES = [
   },
   {
     idx: "03",
+    to: "/services/structural-drafting",
     title: "Structural Drafting Services",
     tag: "Production support",
     summary:
@@ -44,6 +47,7 @@ export const CORE_SERVICES = [
 export const SUPPORTING_CAPABILITIES = [
   {
     idx: "04",
+    to: "/services/structural-drafting",
     title: "BIM & CAD Support",
     tag: "Production support",
     summary:
@@ -110,3 +114,55 @@ export const SUPPORTING_CAPABILITIES = [
 ];
 
 export const SERVICES = [...CORE_SERVICES, ...SUPPORTING_CAPABILITIES];
+
+const STEPS = [
+  { n: "01", title: "Assess", text: "Review your project records" },
+  { n: "02", title: "Organize", text: "Structure and control documents" },
+  { n: "03", title: "Hand over", text: "Deliver a complete closeout package" },
+];
+
+const CLIENT_NEEDS = [
+  "Access to the project documents, drawings, and specifications",
+  "A named contact for questions and approvals",
+  "The project's document and closeout requirements",
+];
+
+// Detail pages. Each is a route under /services/. SEO title/description live in
+// src/lib/seo.js (ROUTE_META) under the same path.
+export const SERVICE_PAGES = [
+  {
+    path: "/services/document-control",
+    eyebrow: "Core service",
+    title: "Managed Document Control",
+    intro: CORE_SERVICES[0].summary,
+    includes: CORE_SERVICES[0].points,
+    steps: STEPS,
+    needs: CLIENT_NEEDS,
+  },
+  {
+    path: "/services/project-closeout",
+    eyebrow: "Core service",
+    title: "Managed Project Closeout",
+    intro: CORE_SERVICES[1].summary,
+    includes: CORE_SERVICES[1].points,
+    steps: STEPS,
+    needs: CLIENT_NEEDS,
+  },
+  {
+    path: "/services/structural-drafting",
+    eyebrow: "Core service",
+    title: "Structural Drafting & BIM/CAD",
+    intro:
+      "Structural drafting and 3D modeling support, with BIM production and model coordination, including drawing and model revisions, schedules, and data extraction.",
+    includes: [
+      ...CORE_SERVICES[2].points,
+      "BIM production support and drawing and model coordination",
+      "Support with identifying model clashes",
+    ],
+    needs: [
+      "The drawings, models, and design information to work from",
+      "A named contact for questions and approvals",
+      "Drafting standards and deliverable requirements",
+    ],
+  },
+];

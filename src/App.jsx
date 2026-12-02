@@ -14,6 +14,8 @@ import About from '@/pages/About';
 import Contact from '@/pages/Contact';
 import Privacy from '@/pages/Privacy';
 import Terms from '@/pages/Terms';
+import ServicePage from '@/pages/ServicePage';
+import { SERVICE_PAGES } from '@/components/services/servicesData';
 
 const AppRoutes = () => {
   return (
@@ -22,6 +24,9 @@ const AppRoutes = () => {
       <Route element={<SiteLayout />}>
         <Route path="/" element={<Home />} />
         <Route path="/services" element={<Services />} />
+        {SERVICE_PAGES.map((page) => (
+          <Route key={page.path} path={page.path} element={<ServicePage page={page} />} />
+        ))}
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/portfolio/:slug" element={<ProjectDetail />} />
         <Route path="/about" element={<About />} />
