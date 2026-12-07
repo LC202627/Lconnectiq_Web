@@ -15,7 +15,7 @@ export const PORTFOLIO_ITEMS = [
       Composition: "Tower · podium · utility block",
       Levels: "5 + podium",
     },
-    services: ["BIM & CAD Support", "Construction Document Management", "Remote Project Coordination Support"],
+    services: ["BIM & CAD Support", "Managed Document Control", "Remote Project Coordination Support"],
     highlights: [
       "Isometric projection showing interconnected structures and exposed skeletons",
       "Open floor plates and steel truss work documented for clash detection",
@@ -38,7 +38,7 @@ export const PORTFOLIO_ITEMS = [
       Composition: "5-story frame · atrium · stair tower",
       Levels: "5",
     },
-    services: ["BIM & CAD Support", "Construction Document Management"],
+    services: ["BIM & CAD Support", "Managed Document Control"],
     highlights: [
       "Hollowed atrium with roof slab removed to expose inner concrete walls",
       "Solid tower section with two arched openings and partial stair visibility",
@@ -107,7 +107,7 @@ export const PORTFOLIO_ITEMS = [
       Composition: "Podium · 3 levels · gabled truss · tower",
       Levels: "3 + tower",
     },
-    services: ["BIM & CAD Support", "Construction Document Management"],
+    services: ["BIM & CAD Support", "Managed Document Control"],
     highlights: [
       "Gabled steel roof truss with parallel rafters and horizontal purlins",
       "Secondary vertical tower extending above the main roofline",
@@ -153,7 +153,7 @@ export const PORTFOLIO_ITEMS = [
       Composition: "Tiered platforms · braced frame",
       Levels: "Multi-level",
     },
-    services: ["BIM & CAD Support", "Construction Document Management", "Workflow & Process Improvement"],
+    services: ["BIM & CAD Support", "Managed Document Control", "Workflow & Process Improvement"],
     highlights: [
       "Tiered platforms carried by vertical steel columns and angular struts",
       "Ribbed metallic deck surfaces with realistic texture",

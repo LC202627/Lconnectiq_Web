@@ -4,11 +4,13 @@ import { Loader2, Send, Check } from "lucide-react";
 import { Select, SelectTrigger, SelectValue, SelectContent, SelectItem } from "@/components/ui/select";
 
 const SERVICES = [
-  "Construction Document Management",
-  "Remote Project Coordination Support",
-  "Construction Technology Support",
+  "Managed Document Control",
+  "Managed Project Closeout",
+  "Structural Drafting Services",
   "BIM & CAD Support",
+  "Remote Project Coordination Support",
   "Project Controls & Reporting",
+  "Construction Technology Support",
   "Workflow & Process Improvement",
   "Not sure, need a consultation",
 ];
