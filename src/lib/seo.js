@@ -22,7 +22,7 @@ export const ROUTE_META = {
   "/services/document-control": {
     title: "Managed Document Control | LConnectiQ",
     description:
-      "RFI and submittal administration, drawing and specification control, registers, and a controlled document trail for construction projects.",
+      "RFI and submittal administration, drawing and specification control, logs, and a controlled document trail for construction projects.",
   },
   "/services/project-closeout": {
     title: "Managed Project Closeout | LConnectiQ",

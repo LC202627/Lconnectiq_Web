@@ -8,7 +8,7 @@ export const CORE_SERVICES = [
     summary:
       "RFI and submittal administration, drawing and specification control, and a clear, organized document trail from project start through records turnover.",
     points: [
-      "RFI and submittal administration, transmittals, registers, and correspondence",
+      "RFI and submittal administration, transmittals, logs, and correspondence",
       "Drawing and specification control with document tracking",
       "Controlled project records and correspondence trail",
       "Document tracking from project start through records turnover",
@@ -77,10 +77,10 @@ export const SUPPORTING_CAPABILITIES = [
     title: "Project Controls, Reporting & Data Management",
     tag: "Controls and reporting",
     summary:
-      "Milestone and schedule tracking, deliverable registers, project logs, and dashboards for clear status reporting.",
+      "Milestone and schedule tracking, deliverable and project logs, and dashboards for clear status reporting.",
     points: [
       "Milestone tracking and schedule coordination",
-      "Deliverable registers with aging and overdue tracking",
+      "Deliverable logs with aging and overdue tracking",
       "Action, decision, and change logs",
       "Project dashboards, status reporting, and performance tracking",
     ],
