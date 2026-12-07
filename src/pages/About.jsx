@@ -2,6 +2,7 @@ import React from "react";
 import PageHeader from "@/components/shared/PageHeader";
 import CTABand from "@/components/shared/CTABand";
 import AboutPurpose from "@/components/about/AboutPurpose";
+import AboutPrinciples from "@/components/about/AboutPrinciples";
 import ProblemSection from "@/components/about/ProblemSection";
 import WhySection from "@/components/about/WhySection";
 import VideoStrip from "@/components/shared/VideoStrip";
@@ -15,6 +16,7 @@ export default function About() {
         subtitle="Construction document control and project coordination support for AEC teams."
       />
       <AboutPurpose />
+      <AboutPrinciples />
       <ProblemSection />
       <VideoStrip
         eyebrow="How we work"
