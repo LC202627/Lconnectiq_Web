@@ -151,7 +151,8 @@ export const SERVICE_PAGES = [
     path: "/services/project-closeout",
     eyebrow: "Core service",
     title: "Managed Project Closeout",
-    intro: CORE_SERVICES[1].summary,
+    intro:
+      "Closeout items identified early, tracked to the end, and delivered as an organized turnover package.",
     how: "We plan closeout early rather than at the end. We list every closeout item the contract and specifications require, track who owes what, follow up on missing items, check what arrives against the requirements, and compile an indexed turnover package.",
     includes: CORE_SERVICES[1].points,
     process: [
