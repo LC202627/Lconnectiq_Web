@@ -20,7 +20,7 @@ export const CORE_SERVICES = [
     title: "Managed Project Closeout",
     tag: "Closeout and turnover",
     summary:
-      "Organized closeout from punch through records turnover: O&M, warranty, and as-built documentation compiled and handed over complete.",
+      "We request items from the responsible parties and follow up on what is missing. We assemble and index the O&M manuals, warranties, and records into the turnover package.",
     points: [
       "Closeout, O&M, and warranty compilation",
       "As-built coordination and records turnover",

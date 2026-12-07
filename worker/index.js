@@ -36,6 +36,9 @@ const PRERENDERED_ROUTES = {
   "/contact": "contact",
   "/privacy": "privacy",
   "/terms": "terms",
+  ...Object.fromEntries(
+    PORTFOLIO_ITEMS.map(({ slug }) => [`/portfolio/${slug}`, `portfolio-${slug}`])
+  ),
 };
 
 // Every path the SPA actually renders. Anything else gets the SPA shell with a
@@ -168,7 +171,8 @@ export default {
     }
 
     const ua = request.headers.get("user-agent") || "";
-    const slug = PRERENDERED_ROUTES[url.pathname];
+    const pathname = url.pathname.replace(/\/+$/, "") || "/";
+    const slug = PRERENDERED_ROUTES[pathname];
     if (slug && BOT_UA_RE.test(ua)) {
       // A clean, header-free GET — deliberately not cloning the inbound
       // request, so no conditional (If-None-Match / If-Modified-Since) or

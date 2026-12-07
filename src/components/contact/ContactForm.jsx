@@ -7,7 +7,7 @@ const SERVICES = [
   "Construction Document Management",
   "Remote Project Coordination Support",
   "Construction Technology Support",
-  "BIM, CAD & Drafting",
+  "BIM & CAD Support",
   "Project Controls & Reporting",
   "Workflow & Process Improvement",
   "Not sure, need a consultation",

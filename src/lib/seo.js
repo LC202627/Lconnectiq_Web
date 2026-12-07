@@ -10,9 +10,9 @@ export const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const ROUTE_META = {
   "/": {
-    title: "LConnectiQ | Construction Document Control & Closeout",
+    title: "LConnectiQ | Construction Back-Office Support",
     description:
-      "Managed document control, managed project closeout, and structural drafting services for construction teams, supported by BIM and CAD, project coordination, project controls, construction technology, and workflow support. Serving the Southeast.",
+      "LConnectiQ provides managed document control, managed project closeout, and structural drafting for U.S. construction teams, with BIM & CAD Support, remote coordination, project controls and reporting, construction technology, and workflow improvement.",
   },
   "/services": {
     title: "Document Control, Closeout & Drafting Services | LConnectiQ",
