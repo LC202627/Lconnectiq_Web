@@ -4,7 +4,7 @@ import AnimatedStat from "@/components/shared/AnimatedStat";
 const STEPS = [
   { n: "01", title: "Assess", text: "Review your project records" },
   { n: "02", title: "Organize", text: "Structure and control documents" },
-  { n: "03", title: "Hand over", text: "Deliver a complete closeout package" },
+  { n: "03", title: "Hand over", text: "Deliver the indexed turnover package in the agreed format" },
 ];
 
 export default function StatsSection() {

@@ -8,12 +8,13 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
+import { PORTFOLIO_ITEMS } from "../src/components/portfolio/portfolioData.js";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const SITE_URL = "https://lconnectiq.com";
 
 async function main() {
-  const { ROUTES, render, LINKEDIN_URL } = await import(
+  const { ROUTES, render, renderProject, LINKEDIN_URL } = await import(
     pathToFileURL(path.join(ROOT, "dist-server", "entry-server.js")).href
   );
 
@@ -23,8 +24,16 @@ async function main() {
 
   const slugFor = (route) => (route === "/" ? "home" : route.replace(/^\//, "").replace(/\//g, "-"));
 
-  for (const [route] of Object.entries(ROUTES)) {
-    const { html, title, description } = render(route);
+  const routes = [
+    ...Object.keys(ROUTES).map((route) => [route, () => render(route)]),
+    ...PORTFOLIO_ITEMS.map((item) => [
+      `/portfolio/${item.slug}`,
+      () => renderProject(item.slug, item),
+    ]),
+  ];
+
+  for (const [route, renderPage] of routes) {
+    const { html, title, description } = renderPage();
     const canonical = route === "/" ? `${SITE_URL}/` : `${SITE_URL}${route}`;
 
     const jsonLd =
@@ -48,7 +57,7 @@ async function main() {
             url: SITE_URL,
             description,
             telephone: "+1-850-721-1804",
-            areaServed: "US-FL",
+            areaServed: "United States",
             slogan: "Leadership. Intelligence. Connection.",
             makesOffer: [
               "Managed Document Control",
