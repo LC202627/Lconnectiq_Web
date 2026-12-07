@@ -37,8 +37,7 @@ export default function AboutPrinciples() {
           <Reveal delay={0.1}>
             <Eyebrow>Vision</Eyebrow>
             <p className="text-navy font-bold text-[clamp(20px,2.4vw,26px)] leading-snug mt-4">
-              A construction industry where every project closes out with complete as-builts,
-              accurate logs, and records the owner can rely on.
+              To be the partner that construction teams trust with their project records.
             </p>
           </Reveal>
         </div>
