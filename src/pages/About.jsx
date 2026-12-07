@@ -4,7 +4,6 @@ import CTABand from "@/components/shared/CTABand";
 import AboutPurpose from "@/components/about/AboutPurpose";
 import AboutPrinciples from "@/components/about/AboutPrinciples";
 import ProblemSection from "@/components/about/ProblemSection";
-import WhySection from "@/components/about/WhySection";
 import VideoStrip from "@/components/shared/VideoStrip";
 
 export default function About() {
@@ -23,7 +22,6 @@ export default function About() {
         title="Structured project support, from startup through closeout."
         description="Every RFI, submittal, and drawing revision moves through a structured, tracked process, so the office, the trades, and the field work from the same information."
       />
-      <WhySection />
       <CTABand />
     </div>
   );
