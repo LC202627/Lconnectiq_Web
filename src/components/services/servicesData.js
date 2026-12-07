@@ -115,18 +115,6 @@ export const SUPPORTING_CAPABILITIES = [
 
 export const SERVICES = [...CORE_SERVICES, ...SUPPORTING_CAPABILITIES];
 
-const STEPS = [
-  { n: "01", title: "Assess", text: "Review your project records" },
-  { n: "02", title: "Organize", text: "Structure and control documents" },
-  { n: "03", title: "Hand over", text: "Deliver a complete closeout package" },
-];
-
-const CLIENT_NEEDS = [
-  "Access to the project documents, drawings, and specifications",
-  "A named contact for questions and approvals",
-  "The project's document and closeout requirements",
-];
-
 // Detail pages. Each is a route under /services/. SEO title/description live in
 // src/lib/seo.js (ROUTE_META) under the same path.
 export const SERVICE_PAGES = [
@@ -135,18 +123,60 @@ export const SERVICE_PAGES = [
     eyebrow: "Core service",
     title: "Managed Document Control",
     intro: CORE_SERVICES[0].summary,
+    how: "We set up and run your project's document control remotely. Drawings, specifications, RFIs, submittals, and transmittals go through one controlled process. Every item is logged, routed, tracked to a status, and kept at its current revision, so your team always knows what is current and what is outstanding.",
     includes: CORE_SERVICES[0].points,
-    steps: STEPS,
-    needs: CLIENT_NEEDS,
+    process: [
+      { title: "Inquiry", text: "You tell us about the project, the team, and the platform you use.", who: "You" },
+      { title: "Scope", text: "We confirm in writing what we will cover and how we will report.", who: "Both" },
+      { title: "Kickoff", text: "You give us access to project documents and name a contact for questions and approvals.", who: "You" },
+      { title: "Set-up", text: "We prepare a document control plan: folder structure, naming, revision rules, and logs.", who: "LConnectiQ" },
+      { title: "Run", text: "We log, route, and track RFIs, submittals, transmittals, and revisions, and send regular status reports.", who: "LConnectiQ" },
+      { title: "Hand over", text: "We turn the controlled records over to the project team, or into closeout.", who: "LConnectiQ" },
+    ],
+    expectUs: [
+      "Every document logged and tracked, with a named owner and a status",
+      "Current revisions identified, and superseded ones marked",
+      "A regular status report listing open and overdue items",
+      "Confidential handling of your project documents",
+    ],
+    expectYou: [
+      "Timely access to documents and to the platform",
+      "A named person who answers questions and makes decisions",
+      "Documents sent through the agreed channel",
+      "Review and approval by the professionals responsible for the project",
+    ],
+    notIncluded: "Design review, technical approval, engineering judgment, or managing construction.",
   },
   {
     path: "/services/project-closeout",
     eyebrow: "Core service",
     title: "Managed Project Closeout",
     intro: CORE_SERVICES[1].summary,
+    how: "We plan closeout early rather than at the end. We list every closeout item the contract and specifications require, track who owes what, follow up on missing items, check what arrives against the requirements, and compile an indexed turnover package.",
     includes: CORE_SERVICES[1].points,
-    steps: STEPS,
-    needs: CLIENT_NEEDS,
+    process: [
+      { title: "Inquiry", text: "You tell us the project stage and the expected completion date.", who: "You" },
+      { title: "Requirements review", text: "We read the contract and specification closeout requirements.", who: "LConnectiQ" },
+      { title: "Closeout matrix", text: "We build a list of every required item (O&M manuals, warranties, as-builts, and others), with who is responsible and when it is due.", who: "LConnectiQ" },
+      { title: "Collection", text: "We request items from the responsible parties and follow up on what is missing.", who: "LConnectiQ, with your introductions" },
+      { title: "Completeness check", text: "We compare what arrived against the matrix and report gaps.", who: "LConnectiQ" },
+      { title: "Compile", text: "We assemble and index the O&M manuals, warranties, and records into the turnover package.", who: "LConnectiQ" },
+      { title: "Turnover", text: "We deliver the package in the agreed format and support punch and final closeout.", who: "LConnectiQ" },
+    ],
+    expectUs: [
+      "A closeout matrix you can see at any time",
+      "Regular updates listing what is complete and what is outstanding",
+      "An indexed, organized turnover package",
+      "Support through punch and final turnover",
+    ],
+    expectYou: [
+      "The contract and specification requirements",
+      "Contact details for subcontractors and suppliers, and your help when someone does not respond",
+      "Prompt answers about which items apply",
+      "Final acceptance by the owner and the responsible professionals",
+    ],
+    notIncluded:
+      "Performing or inspecting the work, or deciding whether work is accepted. We check completeness against the listed requirements. Acceptance stays with the owner and the design team.",
   },
   {
     path: "/services/structural-drafting",
@@ -154,15 +184,33 @@ export const SERVICE_PAGES = [
     title: "Structural Drafting & BIM/CAD",
     intro:
       "Structural drafting and 3D modeling support, with BIM production and model coordination, including drawing and model revisions, schedules, and data extraction.",
+    how: "We provide structural drafting and 3D modeling support from information supplied by the responsible professional. We also support BIM production and model coordination, including help identifying clashes, drawing and model revisions, schedules, and data extraction.",
     includes: [
       ...CORE_SERVICES[2].points,
       "BIM production support and drawing and model coordination",
       "Support with identifying model clashes",
     ],
-    needs: [
-      "The drawings, models, and design information to work from",
-      "A named contact for questions and approvals",
-      "Drafting standards and deliverable requirements",
+    process: [
+      { title: "Inquiry", text: "You describe the project and what you need drafted or modeled.", who: "You" },
+      { title: "Inputs", text: "You send sketches, markups, models, standards, and any reference drawings.", who: "You" },
+      { title: "Deliverables", text: "We confirm sheets or model content, format, and due dates in writing.", who: "Both" },
+      { title: "Production", text: "We draft or model from your information and send it for review.", who: "LConnectiQ" },
+      { title: "Review", text: "Your engineer or designer reviews and sends consolidated comments.", who: "You" },
+      { title: "Revisions", text: "We make the revisions and track each one.", who: "LConnectiQ" },
+      { title: "Issue", text: "We deliver the final files in the agreed format.", who: "LConnectiQ" },
     ],
+    expectUs: [
+      "Drafting and modeling that follow your supplied information and standards",
+      "Revisions tracked and identified on each issue",
+      "Files in the agreed format by the agreed date",
+      "Questions raised early when information is missing or unclear",
+    ],
+    expectYou: [
+      "Complete, current design information to work from",
+      "One consolidated set of review comments per round",
+      "Review and approval of the work by the responsible professional",
+    ],
+    notIncluded:
+      "Engineering design, calculations, or stamping and sealing. The design, and responsibility for it, remain with the engineer or designer of record.",
   },
 ];
