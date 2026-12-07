@@ -94,6 +94,50 @@ const SECURITY_HEADERS = {
   "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
 };
 
+// Safari (iPhone, iPad, Mac) refuses to play an MP4 unless the server answers
+// byte-range requests with 206 Partial Content. Serve /media/*.mp4 range
+// requests here so the hero video plays on every browser.
+const RANGE_RE = /^bytes=(\d*)-(\d*)$/;
+
+async function serveVideoRange(request, env, url) {
+  const full = await env.ASSETS.fetch(new Request(url.href, { method: "GET" }));
+  if (!full.ok) return full;
+  const buf = await full.arrayBuffer();
+  const size = buf.byteLength;
+  const m = RANGE_RE.exec(request.headers.get("range") || "");
+  const type = full.headers.get("content-type") || "video/mp4";
+  const etag = full.headers.get("etag");
+  const base = { "Content-Type": type, "Accept-Ranges": "bytes" };
+  if (etag) base.ETag = etag;
+  if (!m || (m[1] === "" && m[2] === "")) {
+    return new Response(buf, { status: 200, headers: { ...base, "Content-Length": String(size) } });
+  }
+  let start;
+  let end;
+  if (m[1] === "") {
+    start = Math.max(size - Number(m[2]), 0);
+    end = size - 1;
+  } else {
+    start = Number(m[1]);
+    end = m[2] === "" ? size - 1 : Math.min(Number(m[2]), size - 1);
+  }
+  if (start >= size || start > end) {
+    return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${size}` } });
+  }
+  return new Response(buf.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      ...base,
+      "Content-Length": String(end - start + 1),
+      "Content-Range": `bytes ${start}-${end}/${size}`,
+    },
+  });
+}
+
+function isVideoPath(pathname) {
+  return pathname.startsWith("/media/") && pathname.endsWith(".mp4");
+}
+
 function withSecurityHeaders(response) {
   const res = new Response(response.body, response);
   for (const [key, value] of Object.entries(SECURITY_HEADERS)) {
@@ -149,6 +193,10 @@ export default {
       // Fall through to the normal SPA if the snapshot is ever missing.
     }
 
+    if (isVideoPath(url.pathname) && request.method === "GET" && request.headers.has("range")) {
+      return withSecurityHeaders(await serveVideoRange(request, env, url));
+    }
+
     const res = await env.ASSETS.fetch(request);
 
     // Unknown path that fell through to the SPA shell (including missing
@@ -163,6 +211,8 @@ export default {
       return withSecurityHeaders(new Response(res.body, { status: 404, headers: res.headers }));
     }
 
-    return withSecurityHeaders(res);
+    const out = withSecurityHeaders(res);
+    if (isVideoPath(url.pathname)) out.headers.set("Accept-Ranges", "bytes");
+    return out;
   },
 };
