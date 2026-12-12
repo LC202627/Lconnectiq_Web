@@ -12,7 +12,7 @@ export const ROUTE_META = {
   "/": {
     title: "LConnectiQ | Construction Document Control & Closeout",
     description:
-      "LConnectiQ provides managed document control, managed project closeout, and structural drafting for U.S. construction teams, with BIM & CAD Support, remote coordination, project controls and reporting, construction technology, and workflow improvement.",
+      "LConnectiQ provides managed document control, managed project closeout, and structural drafting for U.S. construction teams.",
   },
   "/services": {
     title: "Document Control, Closeout & Drafting Services | LConnectiQ",
@@ -40,21 +40,21 @@ export const ROUTE_META = {
       "Examples of BIM, CAD, construction documentation and project coordination support from LConnectiQ.",
   },
   "/about": {
-    title: "About LConnectiQ | Construction Back-Office Support",
+    title: "About LConnectiQ | Construction Document Control",
     description:
-      "LConnectiQ is a Florida-based construction back-office and workflow support company serving the AEC industry, positioned as a neutral project coordination and document control layer.",
+      "LConnectiQ keeps construction project records controlled, traceable, and ready for turnover. Our mission, values, and how we use technology.",
   },
   "/contact": {
     title: "Contact LConnectiQ | Construction Document Support",
-    description: "Get in touch with LConnectiQ for construction back-office and workflow support services.",
+    description: "Send a project inquiry to LConnectiQ. We respond within one business day.",
   },
   "/privacy": {
     title: "Privacy Policy | LConnectiQ",
-    description: "LConnectiQ's privacy policy.",
+    description: "How LConnectiQ collects and uses the information you send through this website.",
   },
   "/terms": {
     title: "Terms of Service | LConnectiQ",
-    description: "LConnectiQ's terms of service.",
+    description: "The terms for using the LConnectiQ website and services.",
   },
 };
 

@@ -1,0 +1,21 @@
+# LConnectiQ
+
+> LConnectiQ (Lymnea Group LLC, doing business as LConnectiQ) provides managed document control, managed project closeout and structural drafting services to construction teams in the United States. The company was established in 2025 and works remotely. Every inquiry receives a response within one business day.
+
+## Core services
+- [Managed Document Control](https://lconnectiq.com/services/document-control): RFI and submittal administration, drawing and specification control, logs, and a controlled document trail.
+- [Managed Project Closeout](https://lconnectiq.com/services/project-closeout): closeout, O&M and warranty compilation, as-built coordination, and records turnover.
+- [Structural Drafting and BIM/CAD](https://lconnectiq.com/services/structural-drafting): structural drafting, 3D modeling, BIM production, and drawing and model coordination support.
+
+## Supporting capabilities
+BIM and CAD support, remote project coordination support, project controls, reporting and data management, construction technology support, and workflow and process improvement. See [Services](https://lconnectiq.com/services).
+
+## Other pages
+- [About](https://lconnectiq.com/about): mission, vision, values and how technology is used.
+- [Portfolio](https://lconnectiq.com/portfolio): illustrative samples of structural and BIM/CAD work.
+- [Contact](https://lconnectiq.com/contact): project inquiry form.
+
+## Contact
+- Email: info@lconnectiq.com
+- Phone: (850) 721-1804
+- LinkedIn: https://www.linkedin.com/company/lconnectiq/

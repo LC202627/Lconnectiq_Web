@@ -45,7 +45,7 @@ async function main() {
                 "@type": "WebSite",
                 "@id": `${SITE_URL}/#website`,
                 name: "LConnectiQ",
-                alternateName: ["LConnectiQ Construction Support"],
+                alternateName: ["LConnectiQ Construction Support", "LConnectIQ", "L Connect IQ"],
                 url: `${SITE_URL}/`,
               },
               {
@@ -56,7 +56,16 @@ async function main() {
             ...(LINKEDIN_URL ? { sameAs: [LINKEDIN_URL] } : {}),
             url: SITE_URL,
             description,
+            email: "info@lconnectiq.com",
             telephone: "+1-850-721-1804",
+            foundingDate: "2025",
+            contactPoint: {
+              "@type": "ContactPoint",
+              contactType: "customer service",
+              email: "info@lconnectiq.com",
+              telephone: "+1-850-721-1804",
+              availableLanguage: "English",
+            },
             areaServed: "United States",
             slogan: "Leadership. Intelligence. Connection.",
             makesOffer: [
