@@ -1,4 +1,26 @@
+# LConnectiQ robots.txt
+# Policy: search and AI retrieval crawlers are allowed so assistants can find
+# and quote the site. Training crawlers are not allowed.
+
 User-agent: *
 Allow: /
+
+# Search and retrieval crawlers: allowed
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+# Training crawlers: not allowed
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Claude-Web
+User-agent: Google-Extended
+User-agent: CCBot
+Disallow: /
 
 Sitemap: https://lconnectiq.com/sitemap.xml
